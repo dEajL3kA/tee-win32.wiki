@@ -8,6 +8,6 @@ If you want your text to be encoded in a specific character encoding, e.g. [UTF-
 
 ## Example
 
-Properly processing Unicode (UTF-8) text with `tee` is simple:
+Properly processing Unicode (UTF-8) text with `tee` is simple 😏 
 
 ![tee-unicode](https://github.com/dEajL3kA/tee-win32/assets/13333150/f0369f74-3dc2-4263-a725-71751271cb25)
