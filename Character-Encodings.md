@@ -11,3 +11,14 @@ If you want your text to be encoded in a specific character encoding, e.g. [UTF-
 Properly processing Unicode (UTF-8) text with `tee` is simple 😏 
 
 ![tee-unicode](https://github.com/dEajL3kA/tee-win32/assets/13333150/f0369f74-3dc2-4263-a725-71751271cb25)
+
+### Source code
+
+```python
+import sys
+
+text = "Gänsefüßchen Григорий Βαρουφάκης"
+
+with open(1, "w", encoding="utf-8") as out:
+    print(text, file=out)
+```
