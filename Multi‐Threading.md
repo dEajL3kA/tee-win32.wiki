@@ -6,6 +6,8 @@ In order to avoid conflicts, three separate buffers are used. The buffers are or
 
 ## Illustration
 
+The following figures illustrate the buffering scheme:
+
 ![Step #1](https://github.com/dEajL3kA/tee-win32/assets/13333150/4ccff19f-bba1-41e2-8553-036001777529)
 
 ![Step #2](https://github.com/dEajL3kA/tee-win32/assets/13333150/58fabe5d-cff4-48d1-b67a-a5fcbc78941b)
@@ -16,4 +18,5 @@ In order to avoid conflicts, three separate buffers are used. The buffers are or
 
 ![Step #5](https://github.com/dEajL3kA/tee-win32/assets/13333150/073d1ef8-73c7-49a5-ba94-dc0c24755926)
 
-***Note:*** Each orange arrow represents a separate thread. There are *four* concurrent threads in this example.
+> [!NOTE]
+> Each orange arrow represents a separate thread. There are *four* concurrent threads in this example.
