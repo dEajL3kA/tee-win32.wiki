@@ -23,7 +23,7 @@ The following figures illustrate the buffering scheme:
 
 ## Number of Buffers
 
-In theory, this buffering/threading scheme can be implemented with just *two* buffers (double buffering). However, it should be noted that the above illustration only shows one possible sequence! For example, it is possible that *more than one* chunks still are in progress of being written to the destination when the next input chunk arrives. In this situation, double buffering would require the pipeline to stall until a "free" buffer becomes available, whereas triple buffering avoids the stalling:
+In theory, this buffering/threading scheme can be implemented with just *two* buffers (double buffering). However, it should be noted that the above illustration only shows one possible sequence! For example, it may happen that *more than one* chunks still are in progress of being written to the destination when the next input chunk arrives. In this situation, double buffering would require the pipeline to stall until a "free" buffer becomes available, whereas triple buffering avoids the stalling:
 
 ![Folie6](https://github.com/dEajL3kA/tee-win32/assets/13333150/b5b22cb3-c651-4580-8696-388185aeb785)
 
