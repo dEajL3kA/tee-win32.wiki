@@ -4,10 +4,14 @@ Multiple threads are used to optimize the throughput: One thread is created for 
 
 ## Illustration
 
-![Step #1](https://github.com/dEajL3kA/tee-win32/assets/13333150/91a0d2f9-ed2a-4594-81cf-bdcea371ec2c)
+![Step #1](https://github.com/dEajL3kA/tee-win32/assets/13333150/4ccff19f-bba1-41e2-8553-036001777529)
 
-![Step #2](https://github.com/dEajL3kA/tee-win32/assets/13333150/b27285ac-3106-4851-a0e8-bbb052b07fc4)
+![Step #2](https://github.com/dEajL3kA/tee-win32/assets/13333150/58fabe5d-cff4-48d1-b67a-a5fcbc78941b)
 
-![Step #3](https://github.com/dEajL3kA/tee-win32/assets/13333150/f3c0e6cd-ee8f-4b56-8961-dc12070a1700)
+![Step #3](https://github.com/dEajL3kA/tee-win32/assets/13333150/586adb9c-ccdc-4292-b0ef-d860a18b8a96)
 
-![Step #4](https://github.com/dEajL3kA/tee-win32/assets/13333150/ca4f20b5-af96-40e0-bd84-7923bc73725b)
+![Step #4](https://github.com/dEajL3kA/tee-win32/assets/13333150/410c5377-4dc1-45b9-81a9-77bc9a97ee06)
+
+![Step #5](https://github.com/dEajL3kA/tee-win32/assets/13333150/073d1ef8-73c7-49a5-ba94-dc0c24755926)
+
+***Note:*** Each orange arrow (data flow) represents a separate thread!
