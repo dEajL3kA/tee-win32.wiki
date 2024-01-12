@@ -30,9 +30,7 @@ Write UTF-8 string with C/C++:
 #include <io.h>
 #include <fcntl.h>
 
-const wchar_t text[] = L"G\u00E4nsef\u00FC\u00DFchen " //Gänsefüßchen Григорий Βαρουφάκης
-    L"\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 "
-    L"\u0392\u03B1\u03C1\u03BF\u03C5\u03C6\u03AC\u03BA\u03B7\u03C2";
+const wchar_t text[] = L"G\u00E4nsef\u00FC\u00DFchen\n"; //Gänsefüßchen Григорий Βαρουφάκης
 
 int main()
 {
