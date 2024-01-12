@@ -16,6 +16,8 @@ Properly processing Unicode (UTF-8) text with `tee` is simple 😏
 
 Write UTF-8 string with Python:
 ```python
+#!/usr/bin/python
+# -*- coding: utf-8 -*-
 import sys
 
 text = "Gänsefüßchen Григорий Βαρουφάκης"
