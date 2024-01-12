@@ -28,5 +28,4 @@ In theory, this buffering/threading scheme can be implemented with just *two* bu
 ![Folie6](https://github.com/dEajL3kA/tee-win32/assets/13333150/b5b22cb3-c651-4580-8696-388185aeb785)
 
 > [!NOTE]
-> It was found that triple buffering gives a small performance improvement, compared to double buffering.
-> Using more than three buffers did **not** further improve the performance in our tests.
+> It was found that triple buffering gives a small but measurable erformance improvement, compared to double buffering. Using more than three buffers did **not** further improve the performance, though.
