@@ -14,7 +14,7 @@ Properly processing Unicode (UTF-8) text with `tee` is simple 😏
 
 ### Source code
 
-Writing UTF-8 text with Python:
+**Writing UTF-8 text with Python:**
 ```python
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
@@ -23,18 +23,24 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 print("Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄")
 ```
+Result:
+```
+Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄
+```
 
-Writing UTF-8 text with C/C++:
+**Writing UTF-8 text with C/C++:**
 ```c
 #include <stdio.h>
 #include <io.h>
 #include <fcntl.h>
 
-const wchar_t text[] = L"G\u00E4nsef\u00FC\u00DFchen \U0001F604"; // Gänsefüßchen 😄
-
 int main()
 {
     _setmode(_fileno(stdout), _O_U8TEXT);
-    _putws(text);
+    _putws(L"G\u00E4nsef\u00FC\u00DFchen \U0001F604");
 }
+```
+Result:
+```
+Gänsefüßchen 😄
 ```
