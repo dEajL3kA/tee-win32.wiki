@@ -1,6 +1,8 @@
 The [**`tee`**](https://github.com/dEajL3kA/tee-win32/#tee-for-windows) utility uses *multi-threading* and *triple buffering*.
 
-Multiple threads are used to optimize the throughput: One thread is created for reading incoming data from the `stdin` stream into the internal buffer. Another thread is created for writing outgoing data from the internal buffer to the `stdout` stream. Additionally, for each output file, a separate thread is created for dumping (copying) the buffered data into the respective file. Note that all of those threads are running concurrently, allowing data to be read and written at the same time.
+Multiple threads are used to optimize the throughput: One thread is created for reading incoming data from the `stdin` stream into the internal buffer. Another thread is created for writing outgoing data from the internal buffer to the `stdout` stream. Additionally, for each output file, a separate thread is created for dumping (copying) the buffered data into the respective file. All of those threads are running concurrently, allowing data to be read and written at the same time.
+
+In order to avoid conflicts, three separate buffers are used. They buffers are organized as a ring, i.e. every time that a new chunk of data is stored the buffer containing the "oldest" chunk is overwritten. Also, we make sure that a chunk/buffer can only be overwritten, after it has been written completely. Access to the buffers is protected by using [R/W locks](https://en.wikipedia.org/wiki/Readers%E2%80%93writer_lock), which allows multiple "reader" threads to access a buffer at the same time, while "writer" threads always acquire exclusive access to the buffer.
 
 ## Illustration
 
