@@ -16,4 +16,4 @@ In order to avoid conflicts, three separate buffers are used. The buffers are or
 
 ![Step #5](https://github.com/dEajL3kA/tee-win32/assets/13333150/073d1ef8-73c7-49a5-ba94-dc0c24755926)
 
-***Note:*** Each orange arrow (data flow) represents a separate thread!
+***Note:*** Each orange arrow represents a separate thread. There are *four* concurrent threads in this example.
