@@ -20,10 +20,8 @@ Write UTF-8 string with Python:
 # -*- coding: utf-8 -*-
 import sys
 
-text = "Gänsefüßchen Григорий Βαρουφάκης"
-
-with open(1, "w", encoding="utf-8") as out:
-    print(text, file=out)
+sys.stdout.reconfigure(encoding="utf-8")
+print("Gänsefüßchen Григорий Βαρουφάκης")
 ```
 
 Write UTF-8 string with C/C++:
