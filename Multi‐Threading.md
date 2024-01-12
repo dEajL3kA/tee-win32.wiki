@@ -20,3 +20,9 @@ The following figures illustrate the buffering scheme:
 
 > [!NOTE]
 > Each orange arrow represents a separate thread. There are *four* concurrent threads in this example.
+
+## Number of Buffers
+
+In theory, the above buffering/threading scheme can be implemented with just *two* buffers (double buffering). However, it should be noted that the illustration only shows one possible sequence! For example, it is possible that *more than one* chunks of data are still in progress of being written to the destination while a new input chunk becomes available. In this situation, step **t=3** may look like this:
+
+![Folie6](https://github.com/dEajL3kA/tee-win32/assets/13333150/b5b22cb3-c651-4580-8696-388185aeb785)
