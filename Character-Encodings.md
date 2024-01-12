@@ -30,11 +30,11 @@ Writing UTF-8 text with C/C++:
 #include <io.h>
 #include <fcntl.h>
 
-const wchar_t text[] = L"G\u00E4nsef\u00FC\u00DFchen\n"; //Gänsefüßchen
+const wchar_t text[] = L"G\u00E4nsef\u00FC\u00DFchen \U0001F604"; // Gänsefüßchen 😄
 
 int main()
 {
     _setmode(_fileno(stdout), _O_U8TEXT);
-    fputws(text, stdout);
-} 
+    _putws(text);
+}
 ```
