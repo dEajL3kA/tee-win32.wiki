@@ -6,7 +6,7 @@ In order to avoid conflicts, three separate buffers are used. The buffers are or
 
 ## Illustration
 
-The following figures illustrate the buffering scheme:
+The following figures illustrate the buffering/threading scheme:
 
 ![Step #1](https://github.com/dEajL3kA/tee-win32/assets/13333150/4ccff19f-bba1-41e2-8553-036001777529)
 
