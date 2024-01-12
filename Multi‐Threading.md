@@ -1,4 +1,6 @@
-The [**`tee`**](https://github.com/dEajL3kA/tee-win32/#tee-for-windows) utility uses *multi-threading* and *triple buffering*
+The [**`tee`**](https://github.com/dEajL3kA/tee-win32/#tee-for-windows) utility uses *multi-threading* and *triple buffering*.
+
+Multiple threads are used in order to optimize the throughput. One thread is used for reading incoming data from the `stdin` stream into the internal buffer. Another thread is used for writing outgoing data from the internal buffer to the `stdout` stream. Additionally, one thread for each output file is used to dump the data from the internal buffer into the respective file.
 
 ## Illustration
 
