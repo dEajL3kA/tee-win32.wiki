@@ -21,7 +21,7 @@ Write UTF-8 string with Python:
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
-print("Gänsefüßchen Григорий Βαρουφάκης")
+print("Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄")
 ```
 
 Write UTF-8 string with C/C++:
