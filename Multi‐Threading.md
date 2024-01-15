@@ -34,4 +34,4 @@ In theory, this buffering/threading scheme can be implemented with just *two* bu
 
 By default, each incoming chunk of data is placed in a separate buffer. Also, the buffer is released immediately, so that the data can be written to the destinations as soon as possible. This minimizes the response times – but it can be detrimental to the overall performance, if the "source" application produces a large number of small chunks at high frequency.
 
-With **write combining** enabled (option `-b`), *multiple* small chunks of input data can be concatenated into the same buffer, and the buffer will *not* be released until a certain minimum amount of data has been accumulated. This may improve the throughput, but it also comes at the cost of an increased delay.
+With **write combining** enabled (option `-b`), *multiple* small chunks of input data can be concatenated into the same buffer, and the buffer will *not* be released until a certain minimum amount of data has been accumulated. This may improve the throughput, but it also comes at the cost of an increased delay. Therefore, this option is *disabled* by default.
