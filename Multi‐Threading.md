@@ -29,3 +29,7 @@ In theory, this buffering/threading scheme can be implemented with just *two* bu
 
 > [!NOTE]
 > It was found that triple buffering gives a small but measurable performance improvement, compared to simpler double buffering. Using more than three buffers did **not** further improve the performance in our tests, though.
+
+## Write Combining
+
+By default, each incoming chunk of data is placed in a separate buffer. Also, as soon as a new chunk of data has been placed in a buffer, the buffer is released immediately, so that the data can be written to the destinations. This minimizes the response time, but it can be detrimental to overall performance (throughput), if the "source" application produces a large number of small chunks at high frequency.
