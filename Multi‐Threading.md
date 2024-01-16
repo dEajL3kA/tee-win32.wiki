@@ -9,13 +9,9 @@ In order to avoid conflicts, three separate buffers are used. The buffers are or
 The following figures illustrate the buffering/threading scheme:
 
 ![Step #1](https://github.com/dEajL3kA/tee-win32/assets/13333150/4ccff19f-bba1-41e2-8553-036001777529)
-
 ![Step #2](https://github.com/dEajL3kA/tee-win32/assets/13333150/58fabe5d-cff4-48d1-b67a-a5fcbc78941b)
-
 ![Step #3](https://github.com/dEajL3kA/tee-win32/assets/13333150/586adb9c-ccdc-4292-b0ef-d860a18b8a96)
-
 ![Step #4](https://github.com/dEajL3kA/tee-win32/assets/13333150/410c5377-4dc1-45b9-81a9-77bc9a97ee06)
-
 ![Step #5](https://github.com/dEajL3kA/tee-win32/assets/13333150/073d1ef8-73c7-49a5-ba94-dc0c24755926)
 
 > [!NOTE]
