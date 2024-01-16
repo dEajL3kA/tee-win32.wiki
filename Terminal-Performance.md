@@ -36,7 +36,7 @@ Execution time when running *directly* in the Windows terminal:
 > …
 > Execution time: 202.56 sec
 
-Execution time when using **`tee`** as an intermediary buffer:
+Execution time when running the same program and using **`tee`** as an intermediary buffer:
 > ```
 > C:\dev>python rand.py | tee-x64.exe NUL
 > …
