@@ -32,12 +32,14 @@ print("Execution time: {:.2f} sec".format(time_leave - time_enter))
 
 Execution time when running *directly* in the Windows terminal:
 > ```
-> C:\dev>python.exe rand.py
+> C:\dev>python rand.py
 > …
-> Execution time: 42.19 sec
+> Execution time: 202.56 sec
 
 Execution time when using **`tee`** as an intermediary buffer:
 > ```
-> C:\dev>python.exe rand.py | tee-x64.exe NUL
+> C:\dev>python rand.py | tee-x64.exe NUL
 > …
 > Execution time: 42.19 sec
+
+This is equivalent to an overall speed-up of ~**4.8×** 😎 
