@@ -45,4 +45,6 @@ Execution time when using **`tee`** as an intermediary buffer:
 This means that simply passing the output through `tee` results in a speed-up of ~**4.8×** 😎 
 
 > [!NOTE]
-> Tested on an Intel Core i5 4300U with 12 GB of RAM, running on Windows 10 x64 (22H2)
+> Tested on the following machine:
+> 
+> ![grafik](https://github.com/dEajL3kA/tee-win32/assets/13333150/67f06ab8-dc0c-4199-8e35-8515e4d96e89)
