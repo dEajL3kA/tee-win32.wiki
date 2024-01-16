@@ -25,7 +25,7 @@ The following figures illustrate the buffering/threading scheme:
 
 In theory, this buffering/threading scheme can be implemented with just *two* buffers (double buffering). However, it should be noted that the above illustration only shows one possible sequence! For example, it may happen that *more than one* chunks still are in progress of being written to the destination when the next input chunk arrives. In this situation, double buffering would require the pipeline to stall until a "free" buffer becomes available, whereas triple buffering avoids the stalling:
 
-![Folie6](https://github.com/dEajL3kA/tee-win32/assets/13333150/570ddad1-1875-4e25-ae41-fb131d103b79)
+![Alternative](https://github.com/dEajL3kA/tee-win32/assets/13333150/570ddad1-1875-4e25-ae41-fb131d103b79)
 
 > [!NOTE]
 > It was found that triple buffering gives a small but measurable performance improvement, compared to simpler double buffering. Using more than three buffers did **not** further improve the performance in our tests, though.
@@ -35,3 +35,7 @@ In theory, this buffering/threading scheme can be implemented with just *two* bu
 By default, each incoming chunk of data is placed in a separate buffer. Also, the buffer is released immediately, so that the data can be written to the destinations as soon as possible. This minimizes the response times – but it can be detrimental to the overall performance, if the "source" application produces a large number of small chunks at high frequency.
 
 With **write combining** enabled (option `-b`), *multiple* small chunks of input data can be concatenated into the same buffer, and the buffer will *not* be released until a certain minimum amount of data has been accumulated. This may improve the throughput, but it also comes at the cost of an increased delay. Therefore, this option is *disabled* by default.
+
+![write-comb-1](https://github.com/dEajL3kA/tee-win32/assets/13333150/aa26e6ef-a88b-4a07-ba0c-0a1fc8b95777)
+![write-comb-2](https://github.com/dEajL3kA/tee-win32/assets/13333150/adf5f24c-59e2-411b-be12-167ba581af2a)
+![write-comb-3](https://github.com/dEajL3kA/tee-win32/assets/13333150/95ce7788-870f-494d-b5c5-acec34347a98)
