@@ -25,10 +25,10 @@ sys.stdout.reconfigure(encoding="utf-8")
 print("Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄")
 ```
 
-Result:
-```
-Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄
-```
+> Result:
+> ```
+> Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄
+> ```
 
 #### Writing UTF-8 text with C/C++
 
@@ -45,6 +45,6 @@ int main()
 ```
 
 Result:
-```
-Gänsefüßchen 😄
-```
+> ```
+> Gänsefüßchen 😄
+> ```
