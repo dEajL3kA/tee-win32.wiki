@@ -10,4 +10,34 @@ For this specific purpose, we can invoke the **`tee`** program with a `NUL` dest
 ```
 gizmo.exe [...] | tee.exe NUL
 ```
+## Benchmark Results
 
+Here is a simple test program, that generates a bunch of pseudo-random numbers:
+```python
+import time
+from random import random, seed
+
+seed(42)
+
+time_enter = time.monotonic()
+
+for _ in range(1000000):
+    print(random())
+
+time_leave = time.monotonic()
+
+print("----")
+print("Execution time: {:.2f} sec".format(time_leave - time_enter))
+```
+
+Execution time when running *directly* in the Windows terminal:
+> ```
+> C:\dev>python.exe rand.py
+> …
+> Execution time: 42.19 sec
+
+Execution time when using **`tee`** as an intermediary buffer:
+> ```
+> C:\dev>python.exe rand.py | tee-x64.exe NUL
+> …
+> Execution time: 42.19 sec
