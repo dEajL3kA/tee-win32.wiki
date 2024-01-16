@@ -42,7 +42,7 @@ Execution time when using **`tee`** as an intermediary buffer:
 > …
 > Execution time: 42.19 sec
 
-This is equivalent to an overall speed-up of ~**4.8×** 😎 
+This means that simply passing the output through `tee` results in a speed-up of ~**4.8×** 😎 
 
 > [!NOTE]
 > Tested on an Intel Core i5 4300U with 12 GB of RAM, running on Windows 10 x64 (22H2)
