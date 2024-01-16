@@ -4,3 +4,4 @@ Welcome to the [**tee-win32**](https://github.com/dEajL3kA/tee-win32/#tee-for-wi
 
 - [[Character Encodings]]
 - [[Multi‐Threading]]
+- [[Terminal Performance]]
