@@ -25,7 +25,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 print("Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄")
 ```
 
-> Result:
+Result:
 > ```
 > Gänsefüßchen Григорий Βαρουφάκης ゴジラ 😄
 > ```
