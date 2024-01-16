@@ -42,7 +42,7 @@ Execution time when running the same program and using **`tee`** as an intermedi
 > …
 > Execution time: 42.19 sec
 
-This means that simply passing the output through `tee` results in a speed-up of ~**4.8×** 😎 
+Simply passing the output through `tee` results in a speed-up of ~**4.8×** 😎 
 
 > [!NOTE]
 > Tested on the following machine:
